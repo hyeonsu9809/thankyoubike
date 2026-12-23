@@ -1,0 +1,35 @@
+# 땡큐바이크 공식 홈페이지 robots.txt
+# 검색엔진과 AI 검색·답변 크롤러를 모두 허용합니다.
+
+User-agent: *
+Allow: /
+
+# 검색·AI 답변용 크롤러 (허용)
+User-agent: Googlebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://hyeonsu9809.github.io/thankyoubike/sitemap.xml
