@@ -32,4 +32,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://hyeonsu9809.github.io/thankyoubike/sitemap.xml
+Sitemap: https://hyeonsu9809.github.io/-/sitemap.xml
